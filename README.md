@@ -3,9 +3,6 @@
 **Advanced WiFi/LAN Network Discovery Tool**  
 Reveals every hidden device, maps all exposed ports, and creates a stunning interactive network graph.
 
-![Network Map Example](ghost_network_map.png)  
-
-
 ## ✨ Features
 - Automatic subnet detection
 - **Hidden device detection** (ARP vs ICMP — finds firewalled/stealth devices)
