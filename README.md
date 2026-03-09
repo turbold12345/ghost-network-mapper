@@ -4,7 +4,7 @@
 Reveals every hidden device, maps all exposed ports, and creates a stunning interactive network graph.
 
 ![Network Map Example](ghost_network_map.png)  
-*(Add your screenshot here after first run)*
+
 
 ## ✨ Features
 - Automatic subnet detection
@@ -18,7 +18,7 @@ Reveals every hidden device, maps all exposed ports, and creates a stunning inte
 
 1. **Install Nmap** (see detailed OS instructions in the repo wiki or above)
 2. Clone or create the folder
-3. `pip install -r requirements.txt`
+3. `pip install -r requirements.txt.`
 4. Run with **sudo/admin rights** (required for ARP/OS detection)
 
 ## 🚀 Quick Usage
